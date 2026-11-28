@@ -6,7 +6,7 @@
 
 <a name="türkçe"></a>
 ## 🇹🇷 Türkçe
-Bu Python betiği; **Steam**, **Epic Games** ve **GOG** platformlarındaki %100 indirimli oyunları, DLC'leri ve demoları anlık olarak tarar ve listeler.
+Bu Python yazılımı; **Steam**, **Epic Games** ve **GOG** platformlarındaki %100 indirimli oyunları, DLC'leri ve demoları anlık olarak tarar ve listeler.
 
 ---
 
